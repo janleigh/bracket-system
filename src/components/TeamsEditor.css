@@ -1,0 +1,92 @@
+.teams-editor-wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.teams-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.team-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: border-color 0.2s ease;
+}
+
+.team-card:hover {
+  border-color: rgba(255, 179, 176, 0.15);
+}
+
+.team-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+}
+
+.team-number {
+  font-size: 1.5rem;
+}
+
+.team-card-logo-area {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.team-card-logo {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.team-card-logo-placeholder {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--surface-container-low);
+  color: var(--on-surface-variant);
+}
+
+.team-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.25rem;
+}
+
+.team-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.team-field-label {
+  color: var(--on-surface-variant);
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+}
+
+.team-stats-row {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+.team-field-sm {
+  flex: 1;
+}
+
+.team-field-sm .input-field {
+  text-align: center;
+}

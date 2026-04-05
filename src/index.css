@@ -1,0 +1,186 @@
+:root {
+	/* Colors: Tonal Warfare */
+	--surface: #131313;
+	--surface-container-lowest: #0e0e0e;
+	--surface-container-low: #1c1b1b;
+	--surface-container: #201f1f;
+	--surface-container-high: #2a2a2a;
+	--surface-container-highest: #353535;
+
+	--on-surface: #f0f0f0;
+	--on-surface-variant: #a0a0a0;
+
+	--primary: #ffb3b0;
+	--primary-container: #be1e2d;
+	--on-primary-container: #ffffff;
+
+	--secondary: #e9c349;
+	--tertiary: #e9c400;
+
+	--outline-variant: #5b403f;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Manrope', sans-serif;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	padding: 0;
+	background-color: var(--surface);
+	color: var(--on-surface);
+	font-family: var(--font-body);
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography Scale */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.display-font,
+.label {
+	font-family: var(--font-display);
+	text-transform: uppercase;
+	letter-spacing: -0.02em;
+	margin: 0;
+}
+
+.display-lg {
+	font-size: 3.5rem;
+	line-height: 1.1;
+	font-weight: 700;
+}
+
+.label-md {
+	font-size: 0.75rem;
+	font-weight: 600;
+}
+
+/* Utility / Design System Rules */
+.surface-container {
+	background-color: var(--surface-container);
+	border-radius: 0px !important; /* No rounded corners */
+}
+
+.surface-container-low {
+	background-color: var(--surface-container-low);
+	border-radius: 0px !important;
+}
+
+.surface-container-high {
+	background-color: var(--surface-container-high);
+	border-radius: 0px !important;
+}
+
+.ambient-glow {
+	box-shadow: 0 0 20px 2px rgba(255, 179, 176, 0.05); /* 5% primary glow */
+}
+
+.hero-gradient-text {
+	background: var(--primary-container);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+}
+
+.text-red {
+	color: var(--primary-container);
+}
+
+.text-gold {
+	color: var(--secondary);
+}
+
+.text-white {
+	color: var(--on-surface);
+}
+
+.hero-gradient-bg {
+	background: linear-gradient(
+		45deg,
+		var(--primary),
+		var(--primary-container)
+	);
+}
+
+.glass-panel {
+	background-color: var(--surface-container-high);
+	border-radius: 0px !important;
+}
+
+.ghost-border {
+	border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Base button styles etc remain */
+.btn-primary {
+	background-color: var(--primary-container);
+	color: var(--on-primary-container);
+	border: none;
+	border-bottom: 2px solid var(--secondary);
+	border-radius: 0px !important;
+	padding: 0.75rem 1.5rem;
+	font-family: var(--font-display);
+	text-transform: uppercase;
+	font-weight: 700;
+	letter-spacing: 0.05em;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+.btn-primary:active {
+	transform: translateY(2px);
+	border-bottom-width: 0px;
+}
+
+.btn-secondary {
+	background-color: transparent;
+	color: var(--on-surface);
+	border: 1px solid rgba(255, 255, 255, 0.1);
+	border-radius: 0px !important;
+	padding: 0.75rem 1.5rem;
+	font-family: var(--font-display);
+	text-transform: uppercase;
+	font-weight: 700;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+.btn-secondary:hover {
+	background-color: rgba(255, 179, 176, 0.1);
+}
+
+.chamfer {
+	clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 0 100%);
+}
+
+.input-field {
+	background-color: var(--surface-container-lowest);
+	border: 1px solid rgba(255, 255, 255, 0.1);
+	border-radius: 0px !important;
+	color: var(--on-surface);
+	padding: 0.75rem 1rem;
+	font-family: var(--font-body);
+	transition: all 0.2s ease;
+	outline: none;
+	width: 100%;
+}
+.input-field:focus {
+	border-color: var(--primary-container);
+}
+
+.main-bg {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	z-index: -1;
+	background-color: #111111;
+}
